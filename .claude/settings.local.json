@@ -16,7 +16,8 @@
       "Bash(pip:*)",
       "Bash(winget install:*)",
       "Bash(export PATH=\"/c/Users/SR024680/AppData/Local/Programs/Python/Python312:/c/Users/SR024680/AppData/Local/Programs/Python/Python312/Scripts:$PATH\")",
-      "Bash(.venv/Scripts/uvicorn main:app --reload --port 8000)"
+      "Bash(.venv/Scripts/uvicorn main:app --reload --port 8000)",
+      "Bash(git add *)"
     ]
   }
 }
